@@ -65,6 +65,12 @@ ai-product-intelligence/
 
 详见 `prompts/06-portfolio-evaluation.md`。
 
+## 对外 Case Study（招聘方 / 合作伙伴）
+
+| Case | 一句话 | 入口 |
+|------|--------|------|
+| **product-001** 飞书最佳实践库 | 拆「N×N→表驱动工作流」，映射到询盘工单 / 客户门户；先拓扑后 AI | [`research/product-001`](./research/product-001/) |
+
 ## 证据规则（摘要）
 
 - `已知事实` / `合理推测` / `未知信息` / `宣称/未验证`
