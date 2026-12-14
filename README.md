@@ -65,7 +65,7 @@ ai-product-intelligence/
 
 详见 `prompts/06-portfolio-evaluation.md`。
 
-## 对外 Case Study（招聘方 / 合作伙伴）
+## Case Study
 
 | Case | 一句话 | 入口 |
 |------|--------|------|
